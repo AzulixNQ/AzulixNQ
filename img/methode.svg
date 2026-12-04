@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A94AB"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="230" rx="18" fill="#141B2B"/>
+  <g font-size="15" fill="#A3ADC2">
+    <!-- étape 1 : moi -->
+    <rect x="24" y="40" width="208" height="150" rx="14" fill="#1C2A4A" stroke="#7EA2F5" stroke-width="2"/>
+    <text x="44" y="76" fill="#7EA2F5" font-size="15" font-weight="700">1. Moi</text>
+    <text x="44" y="108" fill="#E7ECF5" font-size="19" font-weight="700">Je décide quoi</text>
+    <text x="44" y="132" fill="#E7ECF5" font-size="19" font-weight="700">construire</text>
+    <text x="44" y="162">besoin, priorités, détails</text>
+    <!-- étape 2 : IA -->
+    <rect x="260" y="40" width="208" height="150" rx="14" fill="#2A2148" stroke="#AE95F0" stroke-width="2"/>
+    <text x="280" y="76" fill="#AE95F0" font-size="15" font-weight="700">2. L'IA</text>
+    <text x="280" y="108" fill="#E7ECF5" font-size="19" font-weight="700">écrit le code</text>
+    <text x="280" y="132" fill="#E7ECF5" font-size="19" font-weight="700">et la doc</text>
+    <text x="280" y="162">avec Claude (Anthropic)</text>
+    <!-- étape 3 : tests -->
+    <rect x="496" y="40" width="208" height="150" rx="14" fill="#2A2148" stroke="#AE95F0" stroke-width="2"/>
+    <text x="516" y="76" fill="#AE95F0" font-size="15" font-weight="700">3. L'IA</text>
+    <text x="516" y="108" fill="#E7ECF5" font-size="19" font-weight="700">vérifie avec des</text>
+    <text x="516" y="132" fill="#E7ECF5" font-size="19" font-weight="700">tests automatiques</text>
+    <text x="516" y="162">chiffres recalculés à part</text>
+    <!-- étape 4 : moi -->
+    <rect x="732" y="40" width="208" height="150" rx="14" fill="#1C2A4A" stroke="#7EA2F5" stroke-width="2"/>
+    <text x="752" y="76" fill="#7EA2F5" font-size="15" font-weight="700">4. Moi</text>
+    <text x="752" y="108" fill="#E7ECF5" font-size="19" font-weight="700">J'essaie en vrai</text>
+    <text x="752" y="132" fill="#E7ECF5" font-size="19" font-weight="700">et je valide</text>
+    <text x="752" y="162">retours, bugs, réglages</text>
+    <!-- étape 5 : publication -->
+    <rect x="968" y="40" width="208" height="150" rx="14" fill="#123632" stroke="#4CC7B6" stroke-width="2"/>
+    <text x="988" y="76" fill="#4CC7B6" font-size="15" font-weight="700">5. En ligne</text>
+    <text x="988" y="108" fill="#E7ECF5" font-size="19" font-weight="700">Publication</text>
+    <text x="988" y="132" fill="#E7ECF5" font-size="19" font-weight="700">aux utilisateurs</text>
+    <text x="988" y="162">avec mon accord</text>
+  </g>
+  <g stroke="#8A94AB" stroke-width="2" marker-end="url(#fl)">
+    <path d="M234 115 H256"/><path d="M470 115 H492"/><path d="M706 115 H728"/><path d="M942 115 H964"/>
+  </g>
+</svg>

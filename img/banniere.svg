@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101626"/>
+      <stop offset="1" stop-color="#1B1530"/>
+    </linearGradient>
+    <linearGradient id="trait" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7EA2F5" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#7EA2F5"/>
+      <stop offset="1" stop-color="#F4A6C8"/>
+    </linearGradient>
+    <linearGradient id="aire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EA2F5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7EA2F5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grille" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cadre"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#cadre)">
+    <rect width="1200" height="340" fill="url(#fond)"/>
+    <rect width="1200" height="340" fill="url(#grille)"/>
+    <!-- courbe de données -->
+    <path d="M720 262 L748 248 L769 256 L791 224 L812 232 L840 198 L861 210 L889 170 L911 182 L939 146 L960 160 L988 120 L1009 132 L1038 96 L1059 112 L1087 78 L1108 92 L1136 60 L1165 70 L1200 44 L1200 340 L720 340 Z" fill="url(#aire)"/>
+    <path d="M720 262 L748 248 L769 256 L791 224 L812 232 L840 198 L861 210 L889 170 L911 182 L939 146 L960 160 L988 120 L1009 132 L1038 96 L1059 112 L1087 78 L1108 92 L1136 60 L1165 70 L1200 44" fill="none" stroke="url(#trait)" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#F4A6C8">
+      <circle cx="939" cy="146" r="4"/><circle cx="1038" cy="96" r="4"/><circle cx="1136" cy="60" r="5"/>
+    </g>
+    <!-- bougies discrètes -->
+    <g stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2">
+      <path d="M780 286 V306"/><path d="M810 276 V298"/><path d="M840 262 V290"/><path d="M870 254 V276"/><path d="M900 236 V266"/>
+    </g>
+    <text x="64" y="132" fill="#E7ECF5" font-size="68" font-weight="800" letter-spacing="-1.5">Louis</text>
+    <text x="64" y="176" fill="#F4A6C8" font-size="26" font-weight="700">Azulix</text>
+    <text x="64" y="232" fill="#A3ADC2" font-size="22">Je construis des logiciels, des sites et des vidéos</text>
+    <text x="64" y="262" fill="#A3ADC2" font-size="22">en dirigeant l'IA comme une équipe de développement.</text>
+  </g>
+</svg>
